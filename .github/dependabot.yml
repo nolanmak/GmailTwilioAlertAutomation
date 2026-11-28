@@ -1,0 +1,12 @@
+# From github-ci-security: keeps SHA-pinned actions current. Written once by
+# apply.sh if the repo has no dependabot.yml; the repo owns it after that, so
+# add its package ecosystems here (npm, cargo, pip...) as it needs them.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
